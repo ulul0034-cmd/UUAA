@@ -1,0 +1,6 @@
+{
+  "name": "RekreAktif",
+  "description": "Aplikasi olahraga rekreasi inklusif tanpa biaya dan tanpa alat untuk mendukung SDG 1 dan SDG 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

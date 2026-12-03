@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">RekreAktif</string>
+    <string name="app_tagline">Olahraga Rekreasi Inklusif • Rp0 Biaya</string>
+    <string name="nav_discover">Beranda</string>
+    <string name="nav_stats">Progres</string>
+    <string name="nav_sdg">SDG &amp; Uji</string>
+    <string name="cd_app_hero">Ilustrasi olahraga rekreasi inklusif tanpa biaya</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_play_pause">Putar atau jeda timer latihan</string>
+    <string name="cd_next_exercise">Gerakan berikutnya</string>
+    <string name="cd_prev_exercise">Gerakan sebelumnya</string>
+</resources>
